@@ -1,6 +1,6 @@
 [submodule "sidebrain_back"]
 	path = sidebrain_back
-	url = https://github.com/FR0M-ZER0/sidebrain-back.git
+	url = https://github.com/GalaxyBurst/sidebrain-back.git
 [submodule "sidebrain_front"]
 	path = sidebrain_front
-	url = https://github.com/FR0M-ZER0/sidebrain-front.git
+	url = https://github.com/GalaxyBurst/sidebrain-front.git
